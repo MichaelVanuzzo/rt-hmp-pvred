@@ -1,0 +1,28 @@
+# PVRED real-time configuration for AMASS (SMPL, 25 fps)
+cpu: false
+dataset: amass
+framerate: 25
+num_joint_amass: 24
+num_joint_h36m: 32
+
+source_seq_len: 50
+target_seq_len: 25
+
+hid_size: 1024
+rnn_unit: gru
+num_layer: 3
+residual: true
+veloc: true
+loss_type: 1
+std_mask: true
+out_dropout: 0.2
+pos_embed: true
+pos_embed_dim: 72
+
+learning_rate: 0.0002
+step_size: 800
+gamma: 0.5
+
+# Checkpoint directory and filename (update to your local path)
+checkpoint_dir: path/to/pvred_amass_checkpoints
+checkpoint_file: pvred-amass-25.pt
