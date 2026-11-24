@@ -55,4 +55,4 @@ If you use this real-time integration or the RT-HMP framework, please also cite:
 
 ## License & Attribution
 
-The upstream repository [hongsong-wang/PVRNN](https://github.com/hongsong-wang/PVRNN) does not specify an explicit open-source license file; the files under `model/` and `utils/torch_utils.py` remain subject to the original authors' academic research terms. The real-time wrapper and configuration templates under `real_time/` developed for RT-HMP are released by Michael Vanuzzo under the MIT License — see [real_time/LICENSE](real_time/LICENSE).
+The upstream repository [hongsong-wang/PVRNN](https://github.com/hongsong-wang/PVRNN) does not specify an explicit open-source license file; the files under `model/` and `utils/torch_utils.py` remain subject to the original authors' academic research terms. The real-time wrapper and configuration templates under `real_time/` developed for RT-HMP are released by Michael Vanuzzo under the MIT License (see [real_time/LICENSE](real_time/LICENSE)).
